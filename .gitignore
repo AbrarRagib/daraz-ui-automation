@@ -1,0 +1,30 @@
+# --- Secrets (never commit) ---
+.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Test artifacts / reports ---
+reports/
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+trace.zip
+*.webm
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- pytest / coverage ---
+.pytest_cache/
+.coverage
+htmlcov/

@@ -1,0 +1,4 @@
+username,password,expected
+invalid@example.com,wrongpass,error
+notanemail,123,error
+,,error
